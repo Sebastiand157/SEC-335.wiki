@@ -15,7 +15,7 @@ In this activity you are going to enumerate the hosts in our target network 10.0
 
 Provide a screenshot similar to the one below that shows 1 outbound ping and the captured request and reply.
 
-![image](https://github.com/user-attachments/assets/aea975cc-2455-4632-8783-3aa8e3c1e5f1)
+![one](https://github.com/user-attachments/assets/467aee6e-b6a0-4517-a1b5-644af18aafb6)
 
 ### Deliverable 2.
 
@@ -29,11 +29,13 @@ Collaborate with your teammates from Module 1 to write either a bash script or o
 * Pull the IP out of that response (grep, cut and or awk might be useful)
 * Append the IP to sweep.txt
 
-![image](https://github.com/user-attachments/assets/875c1367-d6eb-4816-8e66-dd4c703cddfd)
+![two](https://github.com/user-attachments/assets/3802527b-89d8-40fe-8780-7a8695c0019d)
 
 The following below is the script I came up with in order to get the results above:
 
-![image](https://github.com/user-attachments/assets/987163e9-daac-4764-b58e-cc1408059aae)
+
+![Three](https://github.com/user-attachments/assets/d6c316a9-e9c4-4c9f-8897-1e9cb1ab96df)
+
 
 ### Upgrades:
 
