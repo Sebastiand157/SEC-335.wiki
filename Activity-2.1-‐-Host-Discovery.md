@@ -47,9 +47,6 @@ Updated Results
 
 ![image](https://github.com/user-attachments/assets/0036068f-818c-428e-8558-bc55c627b19f)
 
-
-## Fping
-
 ### Deliverable 3.
 
 Now, do the same thing with fping.  Investigate the switches that allow you to provide a range of ip addresses as well as reporting the "up" hosts.  You may need to throw out error messages. (I decided the keep the error messages)
@@ -92,7 +89,10 @@ Below is the script used:
 
 ![image](https://github.com/user-attachments/assets/f83618e3-1c80-4785-9074-ec74cdafc738)
 
+### Scripts
 
+Using this link: https://github.com/Sebastiand157/SEC-335/tree/main/week2
+Or by clicking [here](https://github.com/Sebastiand157/SEC-335/tree/main/week2) it will take you to the three scripts I used
 ### Reflection
 
 Overall this Activity was super straightforward and wasn't to difficult. I did want to remove that "is up" part for deliverable 2 so I did change that script. For deliverable 3 I should have also shown results of running the scripts without any error messages. I just really liked having them there, so I didn't consider to try and change that code. Coming up with the first script was the hardest part because I needed a refresher for scripting, but once I got that down the rest just came along.
