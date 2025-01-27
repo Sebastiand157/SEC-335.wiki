@@ -43,11 +43,12 @@ I then updated the code to get a more clear result. Below is the updated script 
 
 Updated Script
 
-![image](https://github.com/user-attachments/assets/b994f503-203c-480a-83dc-a2af23cb246e)
+![four](https://github.com/user-attachments/assets/4a59c058-aba8-4332-9d9d-8f3743bb9765)
+
 
 Updated Results
 
-![image](https://github.com/user-attachments/assets/0036068f-818c-428e-8558-bc55c627b19f)
+![five](https://github.com/user-attachments/assets/eab62f92-ffb4-4ffc-99ec-edbf95afcd47)
 
 ### Deliverable 3.
 
@@ -55,11 +56,11 @@ Now, do the same thing with fping.  Investigate the switches that allow you to p
 
 Below is the script running
 
-![image](https://github.com/user-attachments/assets/00aa52a9-dbe9-42ec-9a59-f151878a82c1)
+![six](https://github.com/user-attachments/assets/e26062d8-e78f-420d-a5cb-58dd2269bdd5)
 
 Below is what is inside the script
 
-![image](https://github.com/user-attachments/assets/c4da18f0-9893-4a76-bb10-e98c27bc95de)
+![seven](https://github.com/user-attachments/assets/ea6a5222-708b-4efb-bb27-a49e7abdbe20)
 
 ## NMAP
 
@@ -69,7 +70,8 @@ Below is what is inside the script
 
 Use nmap's -sn switch to scan 10.0.5.21, it should report that it is up.  Execute nmap with this exercise.  Capture traffic on eth0 using Wireshark.  Provide a screenshot of your wireshark output. (I ran the script twice which is why there are two lines instead of one)
 
-![image](https://github.com/user-attachments/assets/17ae2dbe-aea0-4a70-a73d-88459a6b0a45)
+![eight](https://github.com/user-attachments/assets/484fc88a-2e65-467b-9cd6-10ab36cc5255)
+
 
 ### Deliverable 5.
 
@@ -85,11 +87,11 @@ Nmap sometimes behaves differently when running as a non privileged user.  Be ve
 
 Write a bash one liner or script that conducts an nmap -sn scan of 10.0.5.2-50 and outputs the list of ip addresses to sweep3.txt similarly to the code written for ping and fping.  Take a screenshot that shows the execution and output.
 
-![image](https://github.com/user-attachments/assets/20071cad-7c17-4515-8458-1d7f2b1e90d0)
+![nine](https://github.com/user-attachments/assets/a9682f0f-a472-4121-b84b-ecf9c4bc3232)
 
 Below is the script used:
 
-![image](https://github.com/user-attachments/assets/f83618e3-1c80-4785-9074-ec74cdafc738)
+![ten](https://github.com/user-attachments/assets/7e489115-0c4d-42af-b965-436d5c37c275)
 
 ### Scripts
 
