@@ -107,4 +107,5 @@ I decided to change the port I picked, and that different port (445 to 443) gave
 
 ### Deliverable 8
 
-Scripts/Code provided in a different section in my github :)
+Scripts/Code provided in a different section in my github :) 
+or [click here](https://github.com/Sebastiand157/SEC-335/blob/main/week2/portscanner.sh)
