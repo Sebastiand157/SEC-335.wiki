@@ -12,5 +12,9 @@ In lab 2.1 we used a technique to port scan using bash.  With a partner, revise 
 
 ![dw1](https://github.com/user-attachments/assets/7d996ffd-8e71-48fa-b97c-a172fb08dd62)
 
-Above is the provided version. Below is the one I am submitting for this deliverable
+Above is the provided version. Below is the one I am submitting for this deliverable (When making this I realized afterwards that I was still using week2. I moved everything afterwards)
+
+![image](https://github.com/user-attachments/assets/c12f5ab1-3eae-4187-b7aa-f4b0db3f47d4)
+
+The portscanner2.sh script is located in my code section on this repository.
 
