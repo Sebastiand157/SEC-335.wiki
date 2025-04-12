@@ -2,6 +2,8 @@
 
 ## Click [here](https://docs.google.com/document/d/1T9525VjOafF7tOR7lRsXyA0rrd_KRTqa3nAfRjuj0ng/edit?usp=sharing) to see the deliverables for this assignment.
 
+The link above in it is easier: https://docs.google.com/document/d/1T9525VjOafF7tOR7lRsXyA0rrd_KRTqa3nAfRjuj0ng/edit?usp=sharing
+
 My IPs:
 
 Windows IP 10.0.17.54
