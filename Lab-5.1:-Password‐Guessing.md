@@ -82,4 +82,46 @@ Deliverable 4. Provide a screenshot that displays a prompt when attempting to ac
 
 ![ssd6](https://github.com/user-attachments/assets/249502df-e50b-497b-b525-bbf014a64e98)
 
-*Will Finish Soon*
+Deliverable 5:
+
+For at least 3 shire staff, bypass authentication on the protected directory using the tool of your choice. Provide screenshot(s) showing the tool execution and the guessed password. (Make sure you validate all of these work)
+
+
+Brute Forcing System Accounts
+
+Brute-forcing web logins can be much faster than some other services.  SSH, for example, will often tear-down sessions after 3 failed logins which can slow down password guessing attacks.
+
+The target server also has SSH login accounts for the same staff members though their names are formatted first.lastname. (pippin is a nickname (not a first name) and wouldn't be used) 
+
+### Frodo Word List:
+
+* Brandywine
+* Bildo
+* Pippin
+* Strider
+
+### Pippin Word List:
+
+* Fellowship
+* Pelennor
+* Hobbiton
+* Pippin
+
+### Bildo Word List:
+
+* Bilbo
+* Sting
+* Rivendell
+* Shire
+
+### Results
+
+
+![de1](https://github.com/user-attachments/assets/337249ef-47cc-4116-9c0e-c27c00ebd25c)
+
+![de2](https://github.com/user-attachments/assets/177e3e20-4fff-405d-a606-ec6f2712339a)
+
+![de3](https://github.com/user-attachments/assets/71684f3e-03e1-43b3-b56e-fb6e4ec08237)
+
+
+
